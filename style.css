@@ -1,1 +1,24 @@
-
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#f2f4ef;color:#1b2a49;font:17px/1.6 Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 5vw;background:#fff;border-bottom:2px solid #1b2a49}
+.logo{font-size:26px;font-weight:800;color:#1b2a49;text-decoration:none}
+.logo span{background:#ffe45e;padding:0 6px}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:#1b2a49;text-decoration:none;font-weight:600;padding:6px 10px}
+nav a:hover{border-bottom:3px solid #d62839}
+main{max-width:1000px;margin:auto;padding:0 5vw}
+section{padding:46px 0;border-bottom:1px solid #d5d9cf}
+h1{font-size:clamp(36px,7vw,60px);line-height:1.1;max-width:15ch}
+h1 em{font-style:normal;color:#d62839;text-decoration:underline wavy;text-underline-offset:8px}
+h2{font-size:30px;margin-bottom:16px}
+h3{font-size:20px;margin-bottom:6px}
+.sub{max-width:52ch;margin:18px 0 24px;color:#5a6580;font-size:19px}
+.btn{display:inline-block;background:#1b2a49;color:#fff;border:2px solid #1b2a49;padding:10px 18px;font:600 16px Arial,sans-serif;border-radius:4px;text-decoration:none;margin:4px 8px 4px 0}
+.btn.alt{background:transparent;color:#1b2a49}
+.btn:hover{background:#d62839;border-color:#d62839;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:24px}
+.box{background:#fff;border:1px solid #d5d9cf;border-left:5px solid #1b2a49;padding:18px}
+.box p{color:#5a6580;margin-bottom:10px}
+label{display:block;padding:6px 0}
+footer{text-align:center;padding:18px 5vw;color:#5a6580;border-top:2px solid #1b2a49;background:#fff}
