@@ -1,0 +1,94 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyHub – Student Help</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#f2f4ef;color:#1b2a49;font:17px/1.6 Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 5vw;background:#fff;border-bottom:2px solid #1b2a49}
+.logo{font-size:26px;font-weight:800;color:#1b2a49;text-decoration:none}
+.logo span{background:#ffe45e;padding:0 6px}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:#1b2a49;text-decoration:none;font-weight:600;padding:6px 10px}
+nav a:hover{border-bottom:3px solid #d62839}
+main{max-width:1000px;margin:auto;padding:0 5vw}
+section{padding:46px 0;border-bottom:1px solid #d5d9cf}
+h1{font-size:clamp(36px,7vw,60px);line-height:1.1;max-width:15ch}
+h1 em{font-style:normal;color:#d62839;text-decoration:underline wavy;text-underline-offset:8px}
+h2{font-size:30px;margin-bottom:16px}
+h3{font-size:20px;margin-bottom:6px}
+.sub{max-width:52ch;margin:18px 0 24px;color:#5a6580;font-size:19px}
+.btn{display:inline-block;background:#1b2a49;color:#fff;border:2px solid #1b2a49;padding:10px 18px;font:600 16px Arial,sans-serif;border-radius:4px;text-decoration:none;margin:4px 8px 4px 0}
+.btn.alt{background:transparent;color:#1b2a49}
+.btn:hover{background:#d62839;border-color:#d62839;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-bottom:24px}
+.box{background:#fff;border:1px solid #d5d9cf;border-left:5px solid #1b2a49;padding:18px}
+.box p{color:#5a6580;margin-bottom:10px}
+label{display:block;padding:6px 0}
+footer{text-align:center;padding:18px 5vw;color:#5a6580;border-top:2px solid #1b2a49;background:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#home">Study<span>Hub</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#contents">Contents</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="home">
+  <h1>Exam ki tayari, <em>ek jagah</em></h1>
+  <p class="sub">Past papers, model papers, quizzes and extra notes for classes 9 to 12. Students ki madad ke liye.</p>
+  <a class="btn" href="#contents">Contents dekhein</a>
+</section>
+
+<section id="contents">
+  <h2>Contents</h2>
+  <div class="grid">
+    <div class="box"><h3>Past Papers</h3><p>Pichle saalon ke solved papers.</p><a class="btn alt" href="#">Open</a></div>
+    <div class="box"><h3>Model Papers</h3><p>Exam pattern ke practice papers.</p><a class="btn alt" href="#">Open</a></div>
+    <div class="box"><h3>Quizzes</h3><p>Chhote sawal, apni tayari check karein.</p><a class="btn alt" href="#quizzes">Open</a></div>
+    <div class="box"><h3>Extra Notes</h3><p>Class ke liye zaroori notes.</p><a class="btn alt" href="#">Open</a></div>
+  </div>
+</section>
+
+<section id="quizzes">
+  <h2>Quizzes</h2>
+  <div class="grid">
+    <div class="box">
+      <h3>Math</h3><p>What is 12 × 12?</p>
+      <label><input type="radio" name="m"> 124</label>
+      <label><input type="radio" name="m"> 144</label>
+      <label><input type="radio" name="m"> 132</label>
+    </div>
+    <div class="box">
+      <h3>English</h3><p>Plural of child?</p>
+      <label><input type="radio" name="e"> childs</label>
+      <label><input type="radio" name="e"> children</label>
+      <label><input type="radio" name="e"> childes</label>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p class="sub">StudyHub ek student help website hai. Yahan students ko past papers, model papers, quizzes aur extra notes ek hi jagah milte hain, taake wo exam ki achi tayari kar sakein.</p>
+</section>
+
+</main>
+
+<footer>© 2026 StudyHub. Made for students.</footer>
+</body>
+</html>
+```
+
+Is code ko copy karein aur GitHub par `index.html` naam ki file mein paste kar dein.
